@@ -2,6 +2,8 @@ Healthcare Cost & Utilization Analysis
 
 Project Overview 
 This project performs an end-to-end analysis of healthcare operations using Excel, MySQL, and Power BI to uncover insights into revenue, cost drivers, patient utilization, and insurance contributions. 
+
+![Dashboard preview](Images/Healthcare_Dashboard.pdf)
  
 Objectives 
 •	Analyze healthcare revenue distribution 
